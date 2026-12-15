@@ -1,0 +1,7 @@
+*
+!server.js
+!coach.js
+!src/
+!src/**
+!assets/
+!assets/**

@@ -1,0 +1,49 @@
+{
+  "name": "tracefork",
+  "version": "1.1.1",
+  "description": "分岔实验室 · 基于可执行错因与最小反例的计算机基础课神经符号教学引擎（支持联通元景 MaaS 与 EduWork Skill）",
+  "license": "MIT",
+  "main": "src/core.js",
+  "exports": {
+    ".": "./src/core.js",
+    "./coach": "./coach.js",
+    "./server": "./server.js"
+  },
+  "bin": {
+    "tracefork": "./scripts/cli.js"
+  },
+  "files": [
+    "src",
+    "assets",
+    "demo",
+    "skills",
+    "scripts/cli.js",
+    "scripts/pilot_summary.js",
+    "server.js",
+    "coach.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "education-ai",
+    "misconception-diagnosis",
+    "counterexample",
+    "neuro-symbolic",
+    "yuanjing",
+    "eduwork-skill",
+    "cs408"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/core.test.js tests/server.test.js tests/cli.test.js",
+    "benchmark": "node scripts/benchmark.js",
+    "build": "node scripts/build.js",
+    "check": "node --test tests/core.test.js tests/server.test.js tests/cli.test.js && node scripts/benchmark.js --check && node scripts/build.js --check",
+    "pilot": "node scripts/pilot_summary.js",
+    "live": "node scripts/live.js --confirm"
+  },
+  "private": true
+}

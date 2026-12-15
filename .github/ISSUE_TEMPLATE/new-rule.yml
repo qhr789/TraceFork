@@ -1,0 +1,39 @@
+name: 贡献可执行错因规则（Falsifiable Misconception Rule）
+description: 提交一条能用最短保序反例与标准规则区分开的计算机基础课推理假设
+title: "[Rule] <模块名>：<一句话错因规则名称>"
+labels: ["misconception-rule"]
+body:
+  - type: dropdown
+    id: domain
+    attributes:
+      label: 所属模块
+      options:
+        - Cache 缓存 (cache)
+        - 二分查找 (lower)
+        - 页面置换 Clock (page)
+        - 提议新模块
+    validations:
+      required: true
+  - type: textarea
+    id: operational_rule
+    attributes:
+      label: 可执行规则定义（确定性纯函数行为）
+      description: 请说明该规则在每一步如何更新状态，使得它对任意合法输入给出唯一确定的输出。
+      placeholder: "例如：首次装入页框时将访问位 R 设为 0，仅在后续命中时置 R=1。"
+    validations:
+      required: true
+  - type: textarea
+    id: minimal_witness
+    attributes:
+      label: 最短区分反例（Minimal Witness）
+      description: 给出一组最短输入，使标准规则与该对照规则输出不同（最好还能指出它与哪条既有错因在首题上同错）。
+      placeholder: "F=3，访问序列 [1, 2, 3, 1, 4]：标准 Clock 输出换出页 1，本规则输出换出页 2。"
+    validations:
+      required: true
+  - type: input
+    id: socratic_prompt
+    attributes:
+      label: 课堂追问提示语（不直接剧透答案）
+      placeholder: "刚调入主存的新页，初始访问位 R 应当是 1 还是 0？"
+    validations:
+      required: true

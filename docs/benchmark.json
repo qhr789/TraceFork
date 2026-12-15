@@ -1,0 +1,3292 @@
+{
+  "seed": 20261215,
+  "repetitions": 200,
+  "maxRounds": 6,
+  "notes": "纯合成；非教学效果。题目由显式规则作答，错选时在其他选项中均匀抽取。",
+  "domains": {
+    "cache": {
+      "models": 7,
+      "diagnosis": 325,
+      "transfer": 324,
+      "fixed": [
+        "C001",
+        "C021",
+        "C003",
+        "C024",
+        "C008",
+        "C075"
+      ]
+    },
+    "lower": {
+      "models": 6,
+      "diagnosis": 221,
+      "transfer": 220,
+      "fixed": [
+        "B001",
+        "B008",
+        "B068",
+        "B009",
+        "B114",
+        "B010"
+      ]
+    },
+    "page": {
+      "models": 6,
+      "diagnosis": 257,
+      "transfer": 256,
+      "fixed": [
+        "P001",
+        "P008",
+        "P010",
+        "P006",
+        "P005",
+        "P025"
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "noise": 0,
+      "policies": {
+        "adaptive": {
+          "sessions": 3800,
+          "correct": 3800,
+          "incorrect": 0,
+          "abstain": 0,
+          "at3": 3600,
+          "rounds": 11600
+        },
+        "fixed": {
+          "sessions": 3800,
+          "correct": 3800,
+          "incorrect": 0,
+          "abstain": 0,
+          "at3": 3000,
+          "rounds": 12600
+        },
+        "random": {
+          "sessions": 3800,
+          "correct": 2314,
+          "incorrect": 0,
+          "abstain": 1486,
+          "at3": 1456,
+          "rounds": 17422
+        },
+        "strictAdaptive": {
+          "sessions": 3800,
+          "correct": 3800,
+          "incorrect": 0,
+          "abstain": 0,
+          "at3": 1200,
+          "rounds": 15400
+        },
+        "strictFixed": {
+          "sessions": 3800,
+          "correct": 3800,
+          "incorrect": 0,
+          "abstain": 0,
+          "at3": 1200,
+          "rounds": 15400
+        },
+        "strictRandom": {
+          "sessions": 3800,
+          "correct": 2314,
+          "incorrect": 0,
+          "abstain": 1486,
+          "at3": 991,
+          "rounds": 18342
+        }
+      },
+      "breakdown": [
+        {
+          "domain": "cache",
+          "profile": "truth",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 70,
+              "incorrect": 0,
+              "abstain": 130,
+              "at3": 3,
+              "rounds": 1123
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 70,
+              "incorrect": 0,
+              "abstain": 130,
+              "at3": 0,
+              "rounds": 1149
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "byte",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 196,
+              "incorrect": 0,
+              "abstain": 4,
+              "at3": 111,
+              "rounds": 738
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 196,
+              "incorrect": 0,
+              "abstain": 4,
+              "at3": 0,
+              "rounds": 1016
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "direct",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 195,
+              "incorrect": 0,
+              "abstain": 5,
+              "at3": 118,
+              "rounds": 728
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 195,
+              "incorrect": 0,
+              "abstain": 5,
+              "at3": 0,
+              "rounds": 1013
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "fifo",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 65,
+              "incorrect": 0,
+              "abstain": 135,
+              "at3": 14,
+              "rounds": 1111
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 65,
+              "incorrect": 0,
+              "abstain": 135,
+              "at3": 0,
+              "rounds": 1152
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "full",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 67,
+              "incorrect": 0,
+              "abstain": 133,
+              "at3": 4,
+              "rounds": 1132
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 67,
+              "incorrect": 0,
+              "abstain": 133,
+              "at3": 0,
+              "rounds": 1154
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "unbounded",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 34,
+              "incorrect": 0,
+              "abstain": 166,
+              "at3": 3,
+              "rounds": 1164
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 34,
+              "incorrect": 0,
+              "abstain": 166,
+              "at3": 0,
+              "rounds": 1177
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "alias",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 75,
+              "incorrect": 0,
+              "abstain": 125,
+              "at3": 19,
+              "rounds": 1080
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 1000
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 75,
+              "incorrect": 0,
+              "abstain": 125,
+              "at3": 0,
+              "rounds": 1141
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "truth",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 196,
+              "incorrect": 0,
+              "abstain": 4,
+              "at3": 144,
+              "rounds": 704
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 196,
+              "incorrect": 0,
+              "abstain": 4,
+              "at3": 97,
+              "rounds": 752
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "upper",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 152,
+              "rounds": 648
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "early",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 45,
+              "incorrect": 0,
+              "abstain": 155,
+              "at3": 19,
+              "rounds": 1124
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 45,
+              "incorrect": 0,
+              "abstain": 155,
+              "at3": 15,
+              "rounds": 1128
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "bound",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 190,
+              "incorrect": 0,
+              "abstain": 10,
+              "at3": 134,
+              "rounds": 715
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 190,
+              "incorrect": 0,
+              "abstain": 10,
+              "at3": 89,
+              "rounds": 760
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "exact",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 178,
+              "rounds": 630
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 135,
+              "rounds": 673
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "last",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 54,
+              "incorrect": 0,
+              "abstain": 146,
+              "at3": 28,
+              "rounds": 1090
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 0,
+              "rounds": 800
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 54,
+              "incorrect": 0,
+              "abstain": 146,
+              "at3": 22,
+              "rounds": 1096
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "truth",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 34,
+              "incorrect": 0,
+              "abstain": 166,
+              "at3": 2,
+              "rounds": 1166
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 34,
+              "incorrect": 0,
+              "abstain": 166,
+              "at3": 2,
+              "rounds": 1166
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "lru",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 148,
+              "incorrect": 0,
+              "abstain": 52,
+              "at3": 87,
+              "rounds": 866
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 148,
+              "incorrect": 0,
+              "abstain": 52,
+              "at3": 87,
+              "rounds": 866
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "cold0",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 151,
+              "incorrect": 0,
+              "abstain": 49,
+              "at3": 94,
+              "rounds": 844
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 151,
+              "incorrect": 0,
+              "abstain": 49,
+              "at3": 94,
+              "rounds": 844
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "fifo",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 76,
+              "incorrect": 0,
+              "abstain": 124,
+              "at3": 38,
+              "rounds": 1045
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 76,
+              "incorrect": 0,
+              "abstain": 124,
+              "at3": 38,
+              "rounds": 1045
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "stay",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 118,
+              "incorrect": 0,
+              "abstain": 82,
+              "at3": 60,
+              "rounds": 962
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 118,
+              "incorrect": 0,
+              "abstain": 82,
+              "at3": 60,
+              "rounds": 962
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "hitmove",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 200,
+              "incorrect": 0,
+              "abstain": 0,
+              "at3": 200,
+              "rounds": 600
+            }
+          }
+        }
+      ]
+    },
+    {
+      "noise": 0.1,
+      "policies": {
+        "adaptive": {
+          "sessions": 3800,
+          "correct": 2743,
+          "incorrect": 94,
+          "abstain": 963,
+          "at3": 2614,
+          "rounds": 14421
+        },
+        "fixed": {
+          "sessions": 3800,
+          "correct": 2675,
+          "incorrect": 176,
+          "abstain": 949,
+          "at3": 2208,
+          "rounds": 15035
+        },
+        "random": {
+          "sessions": 3800,
+          "correct": 1593,
+          "incorrect": 93,
+          "abstain": 2114,
+          "at3": 1081,
+          "rounds": 18717
+        },
+        "strictAdaptive": {
+          "sessions": 3800,
+          "correct": 2460,
+          "incorrect": 23,
+          "abstain": 1317,
+          "at3": 874,
+          "rounds": 17741
+        },
+        "strictFixed": {
+          "sessions": 3800,
+          "correct": 2460,
+          "incorrect": 96,
+          "abstain": 1244,
+          "at3": 874,
+          "rounds": 17641
+        },
+        "strictRandom": {
+          "sessions": 3800,
+          "correct": 1518,
+          "incorrect": 75,
+          "abstain": 2207,
+          "at3": 737,
+          "rounds": 19542
+        }
+      },
+      "breakdown": [
+        {
+          "domain": "cache",
+          "profile": "truth",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 133,
+              "incorrect": 11,
+              "abstain": 56,
+              "at3": 133,
+              "rounds": 769
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 111,
+              "incorrect": 23,
+              "abstain": 66,
+              "at3": 0,
+              "rounds": 1040
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 34,
+              "incorrect": 10,
+              "abstain": 156,
+              "at3": 2,
+              "rounds": 1140
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 111,
+              "incorrect": 1,
+              "abstain": 88,
+              "at3": 0,
+              "rounds": 1088
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 111,
+              "incorrect": 21,
+              "abstain": 68,
+              "at3": 0,
+              "rounds": 1068
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 34,
+              "incorrect": 7,
+              "abstain": 159,
+              "at3": 0,
+              "rounds": 1168
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "byte",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 153,
+              "incorrect": 8,
+              "abstain": 39,
+              "at3": 153,
+              "rounds": 717
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 153,
+              "incorrect": 15,
+              "abstain": 32,
+              "at3": 153,
+              "rounds": 712
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 138,
+              "incorrect": 6,
+              "abstain": 56,
+              "at3": 91,
+              "rounds": 845
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 115,
+              "incorrect": 0,
+              "abstain": 85,
+              "at3": 0,
+              "rounds": 1085
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 115,
+              "incorrect": 10,
+              "abstain": 75,
+              "at3": 0,
+              "rounds": 1075
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 112,
+              "incorrect": 4,
+              "abstain": 84,
+              "at3": 0,
+              "rounds": 1090
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "direct",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 146,
+              "incorrect": 7,
+              "abstain": 47,
+              "at3": 146,
+              "rounds": 741
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 146,
+              "incorrect": 6,
+              "abstain": 48,
+              "at3": 146,
+              "rounds": 744
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 134,
+              "incorrect": 6,
+              "abstain": 60,
+              "at3": 85,
+              "rounds": 847
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 117,
+              "incorrect": 0,
+              "abstain": 83,
+              "at3": 0,
+              "rounds": 1083
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 117,
+              "incorrect": 0,
+              "abstain": 83,
+              "at3": 0,
+              "rounds": 1083
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 113,
+              "incorrect": 3,
+              "abstain": 84,
+              "at3": 0,
+              "rounds": 1086
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "fifo",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 129,
+              "incorrect": 16,
+              "abstain": 55,
+              "at3": 0,
+              "rounds": 894
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 116,
+              "incorrect": 22,
+              "abstain": 62,
+              "at3": 0,
+              "rounds": 1037
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 38,
+              "incorrect": 9,
+              "abstain": 153,
+              "at3": 8,
+              "rounds": 1135
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 116,
+              "incorrect": 1,
+              "abstain": 83,
+              "at3": 0,
+              "rounds": 1083
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 116,
+              "incorrect": 5,
+              "abstain": 79,
+              "at3": 0,
+              "rounds": 1079
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 37,
+              "incorrect": 6,
+              "abstain": 157,
+              "at3": 0,
+              "rounds": 1169
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "full",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 138,
+              "incorrect": 8,
+              "abstain": 54,
+              "at3": 138,
+              "rounds": 763
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 128,
+              "incorrect": 15,
+              "abstain": 57,
+              "at3": 0,
+              "rounds": 923
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 39,
+              "incorrect": 9,
+              "abstain": 152,
+              "at3": 3,
+              "rounds": 1142
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 112,
+              "incorrect": 2,
+              "abstain": 86,
+              "at3": 0,
+              "rounds": 1086
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 112,
+              "incorrect": 13,
+              "abstain": 75,
+              "at3": 0,
+              "rounds": 1075
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 34,
+              "incorrect": 7,
+              "abstain": 159,
+              "at3": 0,
+              "rounds": 1173
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "unbounded",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 135,
+              "incorrect": 13,
+              "abstain": 52,
+              "at3": 135,
+              "rounds": 757
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 112,
+              "incorrect": 14,
+              "abstain": 74,
+              "at3": 0,
+              "rounds": 949
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 20,
+              "incorrect": 6,
+              "abstain": 174,
+              "at3": 3,
+              "rounds": 1170
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 103,
+              "incorrect": 1,
+              "abstain": 96,
+              "at3": 0,
+              "rounds": 1096
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 103,
+              "incorrect": 13,
+              "abstain": 84,
+              "at3": 0,
+              "rounds": 1084
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 17,
+              "incorrect": 6,
+              "abstain": 177,
+              "at3": 0,
+              "rounds": 1185
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "alias",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 143,
+              "incorrect": 3,
+              "abstain": 54,
+              "at3": 143,
+              "rounds": 762
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 143,
+              "incorrect": 0,
+              "abstain": 57,
+              "at3": 143,
+              "rounds": 771
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 45,
+              "incorrect": 3,
+              "abstain": 152,
+              "at3": 14,
+              "rounds": 1113
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 117,
+              "incorrect": 1,
+              "abstain": 82,
+              "at3": 0,
+              "rounds": 1082
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 117,
+              "incorrect": 0,
+              "abstain": 83,
+              "at3": 0,
+              "rounds": 1083
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 39,
+              "incorrect": 1,
+              "abstain": 160,
+              "at3": 0,
+              "rounds": 1168
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "truth",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 143,
+              "incorrect": 0,
+              "abstain": 57,
+              "at3": 143,
+              "rounds": 771
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 143,
+              "incorrect": 17,
+              "abstain": 40,
+              "at3": 143,
+              "rounds": 720
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 135,
+              "incorrect": 8,
+              "abstain": 57,
+              "at3": 103,
+              "rounds": 831
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 128,
+              "incorrect": 0,
+              "abstain": 72,
+              "at3": 0,
+              "rounds": 944
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 128,
+              "incorrect": 0,
+              "abstain": 72,
+              "at3": 0,
+              "rounds": 944
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 134,
+              "incorrect": 6,
+              "abstain": 60,
+              "at3": 73,
+              "rounds": 870
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "upper",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 148,
+              "incorrect": 0,
+              "abstain": 52,
+              "at3": 148,
+              "rounds": 756
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 148,
+              "incorrect": 0,
+              "abstain": 52,
+              "at3": 148,
+              "rounds": 756
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 148,
+              "incorrect": 1,
+              "abstain": 51,
+              "at3": 148,
+              "rounds": 753
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 125,
+              "incorrect": 0,
+              "abstain": 75,
+              "at3": 0,
+              "rounds": 950
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 125,
+              "incorrect": 0,
+              "abstain": 75,
+              "at3": 0,
+              "rounds": 950
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 144,
+              "incorrect": 1,
+              "abstain": 55,
+              "at3": 117,
+              "rounds": 793
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "early",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 149,
+              "incorrect": 1,
+              "abstain": 50,
+              "at3": 149,
+              "rounds": 750
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 149,
+              "incorrect": 2,
+              "abstain": 49,
+              "at3": 149,
+              "rounds": 747
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 29,
+              "incorrect": 8,
+              "abstain": 163,
+              "at3": 11,
+              "rounds": 1130
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 133,
+              "incorrect": 0,
+              "abstain": 67,
+              "at3": 0,
+              "rounds": 934
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 133,
+              "incorrect": 2,
+              "abstain": 65,
+              "at3": 0,
+              "rounds": 930
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 29,
+              "incorrect": 8,
+              "abstain": 163,
+              "at3": 10,
+              "rounds": 1133
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "bound",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 150,
+              "incorrect": 7,
+              "abstain": 43,
+              "at3": 150,
+              "rounds": 729
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 150,
+              "incorrect": 15,
+              "abstain": 35,
+              "at3": 150,
+              "rounds": 705
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 140,
+              "incorrect": 7,
+              "abstain": 53,
+              "at3": 103,
+              "rounds": 817
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 135,
+              "incorrect": 0,
+              "abstain": 65,
+              "at3": 0,
+              "rounds": 930
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 135,
+              "incorrect": 1,
+              "abstain": 64,
+              "at3": 0,
+              "rounds": 928
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 135,
+              "incorrect": 6,
+              "abstain": 59,
+              "at3": 66,
+              "rounds": 868
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "exact",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 149,
+              "incorrect": 4,
+              "abstain": 47,
+              "at3": 149,
+              "rounds": 741
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 149,
+              "incorrect": 15,
+              "abstain": 36,
+              "at3": 149,
+              "rounds": 708
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 148,
+              "incorrect": 4,
+              "abstain": 48,
+              "at3": 131,
+              "rounds": 768
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 137,
+              "incorrect": 1,
+              "abstain": 62,
+              "at3": 0,
+              "rounds": 924
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 137,
+              "incorrect": 0,
+              "abstain": 63,
+              "at3": 0,
+              "rounds": 926
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 145,
+              "incorrect": 4,
+              "abstain": 51,
+              "at3": 97,
+              "rounds": 808
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "last",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 153,
+              "incorrect": 0,
+              "abstain": 47,
+              "at3": 153,
+              "rounds": 741
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 153,
+              "incorrect": 6,
+              "abstain": 41,
+              "at3": 153,
+              "rounds": 723
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 41,
+              "incorrect": 6,
+              "abstain": 153,
+              "at3": 24,
+              "rounds": 1094
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 137,
+              "incorrect": 0,
+              "abstain": 63,
+              "at3": 0,
+              "rounds": 926
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 137,
+              "incorrect": 5,
+              "abstain": 58,
+              "at3": 0,
+              "rounds": 916
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 41,
+              "incorrect": 6,
+              "abstain": 153,
+              "at3": 19,
+              "rounds": 1099
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "truth",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 136,
+              "incorrect": 4,
+              "abstain": 60,
+              "at3": 136,
+              "rounds": 780
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 136,
+              "incorrect": 3,
+              "abstain": 61,
+              "at3": 136,
+              "rounds": 783
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 19,
+              "incorrect": 5,
+              "abstain": 176,
+              "at3": 0,
+              "rounds": 1169
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 136,
+              "incorrect": 4,
+              "abstain": 60,
+              "at3": 136,
+              "rounds": 780
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 136,
+              "incorrect": 3,
+              "abstain": 61,
+              "at3": 136,
+              "rounds": 783
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 19,
+              "incorrect": 5,
+              "abstain": 176,
+              "at3": 0,
+              "rounds": 1169
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "lru",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 153,
+              "incorrect": 0,
+              "abstain": 47,
+              "at3": 153,
+              "rounds": 741
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 153,
+              "incorrect": 5,
+              "abstain": 42,
+              "at3": 153,
+              "rounds": 726
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 108,
+              "incorrect": 2,
+              "abstain": 90,
+              "at3": 68,
+              "rounds": 938
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 153,
+              "incorrect": 0,
+              "abstain": 47,
+              "at3": 153,
+              "rounds": 741
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 153,
+              "incorrect": 5,
+              "abstain": 42,
+              "at3": 153,
+              "rounds": 726
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 108,
+              "incorrect": 2,
+              "abstain": 90,
+              "at3": 68,
+              "rounds": 938
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "cold0",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 144,
+              "incorrect": 0,
+              "abstain": 56,
+              "at3": 144,
+              "rounds": 768
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 144,
+              "incorrect": 3,
+              "abstain": 53,
+              "at3": 144,
+              "rounds": 759
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 104,
+              "incorrect": 2,
+              "abstain": 94,
+              "at3": 68,
+              "rounds": 941
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 144,
+              "incorrect": 0,
+              "abstain": 56,
+              "at3": 144,
+              "rounds": 768
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 144,
+              "incorrect": 3,
+              "abstain": 53,
+              "at3": 144,
+              "rounds": 759
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 104,
+              "incorrect": 2,
+              "abstain": 94,
+              "at3": 68,
+              "rounds": 941
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "fifo",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 4,
+              "abstain": 49,
+              "at3": 147,
+              "rounds": 747
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 4,
+              "abstain": 49,
+              "at3": 147,
+              "rounds": 747
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 50,
+              "incorrect": 1,
+              "abstain": 149,
+              "at3": 32,
+              "rounds": 1084
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 4,
+              "abstain": 49,
+              "at3": 147,
+              "rounds": 747
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 4,
+              "abstain": 49,
+              "at3": 147,
+              "rounds": 747
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 50,
+              "incorrect": 1,
+              "abstain": 149,
+              "at3": 32,
+              "rounds": 1084
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "stay",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 8,
+              "abstain": 45,
+              "at3": 147,
+              "rounds": 735
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 11,
+              "abstain": 42,
+              "at3": 147,
+              "rounds": 726
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 76,
+              "incorrect": 0,
+              "abstain": 124,
+              "at3": 40,
+              "rounds": 1041
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 8,
+              "abstain": 45,
+              "at3": 147,
+              "rounds": 735
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 11,
+              "abstain": 42,
+              "at3": 147,
+              "rounds": 726
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 76,
+              "incorrect": 0,
+              "abstain": 124,
+              "at3": 40,
+              "rounds": 1041
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "hitmove",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 0,
+              "abstain": 53,
+              "at3": 147,
+              "rounds": 759
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 0,
+              "abstain": 53,
+              "at3": 147,
+              "rounds": 759
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 0,
+              "abstain": 53,
+              "at3": 147,
+              "rounds": 759
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 0,
+              "abstain": 53,
+              "at3": 147,
+              "rounds": 759
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 0,
+              "abstain": 53,
+              "at3": 147,
+              "rounds": 759
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 147,
+              "incorrect": 0,
+              "abstain": 53,
+              "at3": 147,
+              "rounds": 759
+            }
+          }
+        }
+      ]
+    },
+    {
+      "noise": "random_answers",
+      "policies": {
+        "adaptive": {
+          "sessions": 3800,
+          "correct": 0,
+          "incorrect": 432,
+          "abstain": 3368,
+          "at3": 0,
+          "rounds": 21524
+        },
+        "fixed": {
+          "sessions": 3800,
+          "correct": 0,
+          "incorrect": 346,
+          "abstain": 3454,
+          "at3": 0,
+          "rounds": 21851
+        },
+        "random": {
+          "sessions": 3800,
+          "correct": 0,
+          "incorrect": 130,
+          "abstain": 3670,
+          "at3": 0,
+          "rounds": 22447
+        },
+        "strictAdaptive": {
+          "sessions": 3800,
+          "correct": 0,
+          "incorrect": 86,
+          "abstain": 3714,
+          "at3": 0,
+          "rounds": 22646
+        },
+        "strictFixed": {
+          "sessions": 3800,
+          "correct": 0,
+          "incorrect": 100,
+          "abstain": 3700,
+          "at3": 0,
+          "rounds": 22629
+        },
+        "strictRandom": {
+          "sessions": 3800,
+          "correct": 0,
+          "incorrect": 49,
+          "abstain": 3751,
+          "at3": 0,
+          "rounds": 22697
+        }
+      },
+      "breakdown": [
+        {
+          "domain": "cache",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 51,
+              "abstain": 149,
+              "at3": 0,
+              "rounds": 1050
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 32,
+              "abstain": 168,
+              "at3": 0,
+              "rounds": 1115
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 13,
+              "abstain": 187,
+              "at3": 0,
+              "rounds": 1164
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 8,
+              "abstain": 192,
+              "at3": 0,
+              "rounds": 1192
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1193
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1198
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 42,
+              "abstain": 158,
+              "at3": 0,
+              "rounds": 1077
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 34,
+              "abstain": 166,
+              "at3": 0,
+              "rounds": 1107
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 13,
+              "abstain": 187,
+              "at3": 0,
+              "rounds": 1167
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1196
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1196
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1198
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 47,
+              "abstain": 153,
+              "at3": 0,
+              "rounds": 1061
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 35,
+              "abstain": 165,
+              "at3": 0,
+              "rounds": 1113
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 10,
+              "abstain": 190,
+              "at3": 0,
+              "rounds": 1172
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1196
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 9,
+              "abstain": 191,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 1,
+              "abstain": 199,
+              "at3": 0,
+              "rounds": 1199
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 40,
+              "abstain": 160,
+              "at3": 0,
+              "rounds": 1083
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 29,
+              "abstain": 171,
+              "at3": 0,
+              "rounds": 1124
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 14,
+              "abstain": 186,
+              "at3": 0,
+              "rounds": 1165
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1193
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 8,
+              "abstain": 192,
+              "at3": 0,
+              "rounds": 1192
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1198
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 47,
+              "abstain": 153,
+              "at3": 0,
+              "rounds": 1061
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 32,
+              "abstain": 168,
+              "at3": 0,
+              "rounds": 1116
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 11,
+              "abstain": 189,
+              "at3": 0,
+              "rounds": 1173
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1193
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1193
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1198
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 59,
+              "abstain": 141,
+              "at3": 0,
+              "rounds": 1028
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 39,
+              "abstain": 161,
+              "at3": 0,
+              "rounds": 1099
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 14,
+              "abstain": 186,
+              "at3": 0,
+              "rounds": 1164
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 8,
+              "abstain": 192,
+              "at3": 0,
+              "rounds": 1192
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 9,
+              "abstain": 191,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1196
+            }
+          }
+        },
+        {
+          "domain": "cache",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 50,
+              "abstain": 150,
+              "at3": 0,
+              "rounds": 1052
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 34,
+              "abstain": 166,
+              "at3": 0,
+              "rounds": 1110
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 14,
+              "abstain": 186,
+              "at3": 0,
+              "rounds": 1161
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1193
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 9,
+              "abstain": 191,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 1,
+              "abstain": 199,
+              "at3": 0,
+              "rounds": 1199
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 17,
+              "abstain": 183,
+              "at3": 0,
+              "rounds": 1149
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 17,
+              "abstain": 183,
+              "at3": 0,
+              "rounds": 1149
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1188
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 5,
+              "abstain": 195,
+              "at3": 0,
+              "rounds": 1190
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1196
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1189
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1179
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 13,
+              "abstain": 187,
+              "at3": 0,
+              "rounds": 1161
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1194
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 0,
+              "abstain": 200,
+              "at3": 0,
+              "rounds": 1200
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1194
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1195
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 6,
+              "abstain": 194,
+              "at3": 0,
+              "rounds": 1182
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 19,
+              "abstain": 181,
+              "at3": 0,
+              "rounds": 1143
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 1,
+              "abstain": 199,
+              "at3": 0,
+              "rounds": 1198
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1186
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1194
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 13,
+              "abstain": 187,
+              "at3": 0,
+              "rounds": 1161
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 15,
+              "abstain": 185,
+              "at3": 0,
+              "rounds": 1155
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1188
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1194
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1192
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1192
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 17,
+              "abstain": 183,
+              "at3": 0,
+              "rounds": 1149
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 16,
+              "abstain": 184,
+              "at3": 0,
+              "rounds": 1152
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1179
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1192
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 6,
+              "abstain": 194,
+              "at3": 0,
+              "rounds": 1188
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            }
+          }
+        },
+        {
+          "domain": "lower",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 9,
+              "abstain": 191,
+              "at3": 0,
+              "rounds": 1173
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1179
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 5,
+              "abstain": 195,
+              "at3": 0,
+              "rounds": 1185
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 1,
+              "abstain": 199,
+              "at3": 0,
+              "rounds": 1198
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 1,
+              "abstain": 199,
+              "at3": 0,
+              "rounds": 1198
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1194
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 5,
+              "abstain": 195,
+              "at3": 0,
+              "rounds": 1185
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1194
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 1,
+              "abstain": 199,
+              "at3": 0,
+              "rounds": 1197
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 5,
+              "abstain": 195,
+              "at3": 0,
+              "rounds": 1185
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1194
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 1,
+              "abstain": 199,
+              "at3": 0,
+              "rounds": 1197
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 5,
+              "abstain": 195,
+              "at3": 0,
+              "rounds": 1185
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1179
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1192
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 5,
+              "abstain": 195,
+              "at3": 0,
+              "rounds": 1185
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1179
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1192
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1188
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1188
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1179
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 6,
+              "abstain": 194,
+              "at3": 0,
+              "rounds": 1182
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1194
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 7,
+              "abstain": 193,
+              "at3": 0,
+              "rounds": 1179
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 6,
+              "abstain": 194,
+              "at3": 0,
+              "rounds": 1182
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1194
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1188
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1195
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1188
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 2,
+              "abstain": 198,
+              "at3": 0,
+              "rounds": 1195
+            }
+          }
+        },
+        {
+          "domain": "page",
+          "profile": "random",
+          "policies": {
+            "adaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "fixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "random": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1190
+            },
+            "strictAdaptive": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "strictFixed": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 3,
+              "abstain": 197,
+              "at3": 0,
+              "rounds": 1191
+            },
+            "strictRandom": {
+              "sessions": 200,
+              "correct": 0,
+              "incorrect": 4,
+              "abstain": 196,
+              "at3": 0,
+              "rounds": 1190
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

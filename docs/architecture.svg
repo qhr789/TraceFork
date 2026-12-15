@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" role="img" aria-label="TraceFork 分岔实验室神经符号系统架构图">
+  <defs>
+    <style>
+      .bg { fill: #f6f6f0; }
+      .panel { fill: #ffffff; stroke: #d3dfd4; stroke-width: 1.5; rx: 18; }
+      .core { fill: #123f37; rx: 18; }
+      .ai { fill: #fff5e7; stroke: #e6cbb0; stroke-width: 1.5; rx: 18; }
+      .eco { fill: #eaf1e8; stroke: #c6d8ca; stroke-width: 1.5; rx: 18; }
+      .chip { fill: #f0f6ef; stroke: #cde0d2; stroke-width: 1.2; rx: 10; }
+      .chipDark { fill: #1e5449; stroke: #4b8073; stroke-width: 1.2; rx: 10; }
+      .chipWarm { fill: #ffffff; stroke: #e3c3a3; stroke-width: 1.2; rx: 10; }
+      .t-tag { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.5px; fill: #105c4c; }
+      .t-tagLight { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.5px; fill: #ffdca8; }
+      .t-tagWarm { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.5px; fill: #9e491b; }
+      .t-h { font: 700 18px -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #192e2b; }
+      .t-hLight { font: 700 18px -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #ffffff; }
+      .t-b { font: 600 13.5px -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #192e2b; }
+      .t-bLight { font: 600 13.5px -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #effff6; }
+      .t-s { font: 400 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #546661; }
+      .t-sLight { font: 400 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #c2dfd3; }
+      .line { stroke: #105c4c; stroke-width: 2; fill: none; }
+      .lineWarm { stroke: #b9652a; stroke-width: 2; fill: none; stroke-dasharray: 6 4; }
+    </style>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#105c4c"/>
+    </marker>
+    <marker id="arrowWarm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#b9652a"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="560" rx="22" class="bg"/>
+
+  <!-- Top Layer: Web & Offline Dual UI -->
+  <rect x="32" y="26" width="1056" height="114" class="panel"/>
+  <text x="56" y="52" class="t-tag">01 / INTERACTION &amp; OFFLINE LAYER · 双模零依赖前端（demo/TraceFork.html · 92 KB 单文件 / 本地 HTTP）</text>
+  <text x="56" y="77" class="t-h">学生自测、反例推演与教师匿名课堂工作台</text>
+
+  <rect x="430" y="42" width="150" height="80" class="chip"/>
+  <text x="446" y="68" class="t-b">自测诊断</text>
+  <text x="446" y="88" class="t-s">3–6 题自适应追问</text>
+  <text x="446" y="106" class="t-s">快筛 / 20× 审慎复核</text>
+
+  <rect x="592" y="42" width="150" height="80" class="chip"/>
+  <text x="608" y="68" class="t-b">反例工坊</text>
+  <text x="608" y="88" class="t-s">双规则状态并列重放</text>
+  <text x="608" y="106" class="t-s">最短保序子序列收缩</text>
+
+  <rect x="754" y="42" width="150" height="80" class="chip"/>
+  <text x="770" y="68" class="t-b">课堂讲评</text>
+  <text x="770" y="88" class="t-s">本机匿名报告去重汇总</text>
+  <text x="770" y="106" class="t-s">10 分钟共性讲评卡</text>
+
+  <rect x="916" y="42" width="150" height="80" class="chip"/>
+  <text x="932" y="68" class="t-b">实验数据</text>
+  <text x="932" y="88" class="t-s">固定种子 3,800 轮复算</text>
+  <text x="932" y="106" class="t-s">乱选偶合压力测试</text>
+
+  <!-- Center-Left: Deterministic Formal Engine -->
+  <rect x="32" y="176" width="654" height="236" class="core"/>
+  <text x="56" y="204" class="t-tagLight">02 / DETERMINISTIC FORMAL ENGINE · 确定性形式化推理内核（src/core.js）</text>
+  <text x="56" y="230" class="t-hLight">模拟器算对错与反例 · 标准规则可逐步核对</text>
+
+  <rect x="56" y="248" width="296" height="70" class="chipDark"/>
+  <text x="72" y="272" class="t-bLight">408 三大基础课 · 19 条可执行规则</text>
+  <text x="72" y="292" class="t-sLight">计组 Cache(7) · 数据结构二分(6) · OS 页面置换(6)</text>
+  <text x="72" y="308" class="t-sLight">1,603 内置输入 + 6,000 随机独立 Oracle 校验</text>
+
+  <rect x="366" y="248" width="296" height="70" class="chipDark"/>
+  <text x="382" y="272" class="t-bLight">贝叶斯更新 &amp; 成本敏感互信息选题</text>
+  <text x="382" y="292" class="t-sLight">I(H;Y|q) ÷ 题长成本 ÷ 重复分割惩罚</text>
+  <text x="382" y="308" class="t-sLight">优先挑出能让候选错因分岔的下一题</text>
+
+  <rect x="56" y="328" width="296" height="68" class="chipDark"/>
+  <text x="72" y="352" class="t-bLight">Ville 不等式 e-process 审慎拒判门</text>
+  <text x="72" y="371" class="t-sLight">均匀猜答零假设下 E_t ≥ 20（偶合上界 ≤ 5%）</text>
+  <text x="72" y="387" class="t-sLight">证据矛盾时枚举返回最小冲突记录子集</text>
+
+  <rect x="366" y="328" width="296" height="68" class="chipDark"/>
+  <text x="382" y="352" class="t-bLight">保序最短反例收缩 &amp; 保留迁移池</text>
+  <text x="382" y="371" class="t-sLight">枚举子序列重算初态，保留能区分规则的最短序列</text>
+  <text x="382" y="387" class="t-sLight">800 道不重合保留题检验概念迁移</text>
+
+  <!-- Center-Right: Neuro-Symbolic Unicom Yuanjing MaaS -->
+  <rect x="716" y="176" width="372" height="236" class="ai"/>
+  <text x="740" y="204" class="t-tagWarm">03 / NEURO-SYMBOLIC AI · 联通元景协同层</text>
+  <text x="740" y="230" class="t-h">中国联通元景 MaaS 教学策略编排</text>
+
+  <rect x="740" y="248" width="324" height="68" class="chipWarm"/>
+  <text x="756" y="271" class="t-b">双场景受控接入（coach.js · OpenAI 兼容）</text>
+  <text x="756" y="290" class="t-s">• POST /api/guide：解析一句困惑 → 策略/观察点/迁移题</text>
+  <text x="756" y="306" class="t-s">• POST /api/brief：全班聚合分布 → 10 分钟讲评方案</text>
+
+  <rect x="740" y="326" width="324" height="70" class="chipWarm"/>
+  <text x="756" y="349" class="t-b">固定官方端点和结果白名单</text>
+  <text x="756" y="368" class="t-s">• 自动剥离 &lt;think&gt; 推理标签，基础隐私过滤、各自同意</text>
+  <text x="756" y="385" class="t-s">• 越界题号/超时自动回退本地策略，不改动本地判分</text>
+
+  <!-- Bottom Layer: Open-Source & EduWork Ecosystem -->
+  <rect x="32" y="442" width="1056" height="92" class="eco"/>
+  <text x="56" y="468" class="t-tag">04 / OPEN ECOSYSTEM &amp; AGENT SKILL · 开源复用与可复核工具链</text>
+  <text x="56" y="495" class="t-h">面向 EduWork 的技能模板 · CLI / HTTP 公共组件 · 一键全量复算</text>
+  <text x="56" y="517" class="t-s">skills/tracefork/SKILL.md（供 EduWork 智能体调用 simulate / shrink / diagnose） · POST /api/simulate · npm run check 逐字节核验</text>
+
+  <rect x="812" y="458" width="254" height="60" class="chip"/>
+  <text x="828" y="483" class="t-b">可核验开源交付（MIT）</text>
+  <text x="828" y="503" class="t-s">Node.js 验证 · 本地 Docker · 静态 Pages</text>
+
+  <!-- Connectors -->
+  <path d="M 350 140 L 350 174" class="line" marker-end="url(#arrowGreen)" marker-start="url(#arrowGreen)"/>
+  <path d="M 902 140 L 902 174" class="lineWarm" marker-end="url(#arrowWarm)" marker-start="url(#arrowWarm)"/>
+  <path d="M 688 294 L 714 294" class="lineWarm" marker-end="url(#arrowWarm)" marker-start="url(#arrowWarm)"/>
+  <path d="M 350 412 L 350 440" class="line" marker-end="url(#arrowGreen)" marker-start="url(#arrowGreen)"/>
+</svg>
