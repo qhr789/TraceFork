@@ -1,7 +1,7 @@
 name: Deploy Live Demo to Pages
 on:
-  push:
-    branches: [main]
+  # Enable Pages and select GitHub Actions in repository settings before running.
+  # Deployment is optional; Reproducibility still runs for every push and PR.
   workflow_dispatch:
 permissions:
   contents: read
