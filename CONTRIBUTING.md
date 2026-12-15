@@ -11,5 +11,5 @@
    npm run build
    npm run check
    ```
-   确认全部 15 项自动化测试（含最短见证穷举最小性、20× 鞅期望守恒、CLI 与 Skill 契约）100% 通过，并同步更新 `docs/METHOD.md` 中的基准表格。
+   确认全部 19 项自动化测试（含最短见证穷举最小性、20× 鞅期望守恒、CLI 与 Skill 契约）通过，并同步更新 `docs/METHOD.md` 中的基准表格。
 5. **发起 Pull Request**：写明复现路径、最短反例与结论适用边界。
